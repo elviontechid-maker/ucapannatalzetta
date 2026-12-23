@@ -490,19 +490,21 @@
       margin-top: 2px;
     }
 
-    .cover-hero {
-      position: relative;
-      border-radius: 8px;
-      overflow: hidden;
-      height: 290px;
-      border: 1px solid #cbbba0;
-      margin-bottom: 14px;
+    /* FOTO SAMPUL DI ATAS & TIDAK TERTUTUP TULISAN */
+   .cover-hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 50%;
+      display: block;
     }
 
     .cover-hero img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center top;
+      display: block;
     }
 
     .cover-tag {
@@ -519,25 +521,25 @@
     }
 
     .cover-headline-box {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      background: linear-gradient(to top, rgba(15, 13, 10, 0.92), transparent);
-      color: #fff;
-      padding: 28px 16px 14px;
+      background: #fffdf9;
+      color: var(--ink-dark);
+      padding: 12px 14px;
+      border-left: 3px solid var(--burgundy);
+      border-radius: 0 8px 8px 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+      margin-bottom: 12px;
     }
 
     .cover-headline-box h2 {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 1.65rem;
+      font-size: 1.55rem;
       font-weight: 700;
       line-height: 1.15;
     }
 
     .cover-headline-box p {
       font-size: 0.84rem;
-      color: #e6dccb;
+      color: var(--ink-muted);
       margin-top: 4px;
     }
 
@@ -665,6 +667,7 @@
       width: 100%;
       height: 115px;
       object-fit: cover;
+      object-position: center top;
       display: block;
       margin-bottom: 6px;
     }
@@ -973,11 +976,12 @@
 
         <div class="cover-hero">
           <span class="cover-tag">Edisi Khusus</span>
-          <img src="images/foto1.jpeg" alt="Sampul Utama Natal" />
-          <div class="cover-headline-box">
-            <h2>Merry Christmas, My Love!🎅🏻🎄</h2>
-            <p>Edisi spesial tentang kamu & aku.</p>
-          </div>
+          <img src="images/foto4.jpeg" alt="Sampul Utama Natal" />
+        </div>
+
+        <div class="cover-headline-box">
+          <h2>Merry Christmas, My Love!🎅🏻🎄</h2>
+          <p>Edisi spesial tentang kamu & aku.</p>
         </div>
 
         <div class="cover-footer-strip">
