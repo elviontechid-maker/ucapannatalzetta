@@ -490,20 +490,21 @@
       margin-top: 2px;
     }
 
-    /* FOTO SAMPUL DI ATAS & TIDAK TERTUTUP TULISAN */
-   .cover-hero img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: 50% 50%;
-      display: block;
+    /* FOTO SAMPUL DENGAN TULISAN DI DALAMNYA */
+    .cover-hero {
+      position: relative;
+      border-radius: 8px;
+      overflow: hidden;
+      height: 330px;
+      border: 1px solid #cbbba0;
+      margin-bottom: 12px;
     }
 
     .cover-hero img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center top;
+      object-position: 50% 35%;
       display: block;
     }
 
@@ -518,29 +519,33 @@
       letter-spacing: 1.5px;
       padding: 5px 10px;
       text-transform: uppercase;
+      z-index: 2;
     }
 
     .cover-headline-box {
-      background: #fffdf9;
-      color: var(--ink-dark);
-      padding: 12px 14px;
-      border-left: 3px solid var(--burgundy);
-      border-radius: 0 8px 8px 0;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
-      margin-bottom: 12px;
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 36px 14px 14px;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.35) 60%, transparent 100%);
+      color: #fff;
+      z-index: 2;
     }
 
     .cover-headline-box h2 {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 1.55rem;
+      font-size: 1.65rem;
       font-weight: 700;
       line-height: 1.15;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
     }
 
     .cover-headline-box p {
       font-size: 0.84rem;
-      color: var(--ink-muted);
-      margin-top: 4px;
+      color: rgba(255, 255, 255, 0.9);
+      margin-top: 3px;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
     }
 
     .cover-footer-strip {
@@ -977,11 +982,10 @@
         <div class="cover-hero">
           <span class="cover-tag">Edisi Khusus</span>
           <img src="images/foto4.jpeg" alt="Sampul Utama Natal" />
-        </div>
-
-        <div class="cover-headline-box">
-          <h2>Merry Christmas, My Love!🎅🏻🎄</h2>
-          <p>Edisi spesial tentang kamu & aku.</p>
+          <div class="cover-headline-box">
+            <h2>Merry Christmas, My Love!🎅🏻🎄</h2>
+            <p>Edisi spesial tentang kamu & aku.</p>
+          </div>
         </div>
 
         <div class="cover-footer-strip">
