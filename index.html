@@ -9,8 +9,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --red-arcade: #e63946;
-      --red-dark: #b51724;
+      --red-arcade: #1d6fa5;
+      --red-dark: #134b73;
       --cream-cabinet: #fff8eb;
       --gold-accent: #f4a261;
       --gold-luxury: #c59b48;
@@ -18,7 +18,7 @@
       --paper-edge: #ede4d3;
       --ink-dark: #1d1a16;
       --ink-muted: #5c5346;
-      --forest-deep: #143625;
+      --forest-deep: #7a1626;
       --burgundy: #6e1e2a;
     }
 
@@ -31,7 +31,7 @@
 
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      background: radial-gradient(circle at top, #1f4030 0%, #0d1f17 100%);
+      background: radial-gradient(circle at top, #7d1726 0%, #3d0912 58%, #1f0409 100%);
       color: var(--ink-dark);
       min-height: 100dvh;
       overflow-x: hidden;
@@ -70,8 +70,8 @@
       background: var(--red-arcade);
       border-radius: 28px 28px 20px 20px;
       padding: 14px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), inset 0 4px 0 rgba(255, 255, 255, 0.3);
-      border: 4px solid #8f111c;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 2px rgba(244, 162, 97, 0.35), inset 0 4px 0 rgba(255, 255, 255, 0.3);
+      border: 4px solid #123e5c;
     }
 
     .awning {
@@ -79,8 +79,8 @@
         90deg,
         #ffffff 0px,
         #ffffff 22px,
-        #d62828 22px,
-        #d62828 44px
+        #2b8fd1 22px,
+        #2b8fd1 44px
       );
       height: 36px;
       border-radius: 16px 16px 8px 8px;
@@ -125,7 +125,7 @@
       height: 325px;
       background: linear-gradient(180deg, #dff4ff 0%, #bde0fe 76%, #f4a261 76%, #e76f51 100%);
       border-radius: 14px;
-      border: 4px solid #8f111c;
+      border: 4px solid #123e5c;
       overflow: hidden;
       box-shadow: inset 0 8px 20px rgba(0, 0, 0, 0.18);
     }
@@ -278,7 +278,8 @@
       text-align: center;
       padding: 3px;
       font-family: 'Fredoka', sans-serif;
-      font-size: 0.62rem;
+      font-size: 0.59rem;
+      line-height: 1.08;
       font-weight: 600;
       border: 3px solid #1d1a16;
       box-shadow: 0 4px 0 rgba(0,0,0,0.2);
@@ -289,19 +290,19 @@
     }
 
     .prize-item .emoji {
-      font-size: 1.35rem;
+      font-size: 1.3rem;
       line-height: 1.1;
     }
 
-    .prize-iphone { background: #a8dadc; color: #1d3557; }
-    .prize-money { background: #b7e4c7; color: #1b4332; }
+    .prize-house { background: #a8dadc; color: #1d3557; }
+    .prize-car { background: #b7e4c7; color: #1b4332; }
     .prize-card { background: #ffd166; color: #6e1e2a; animation: pulseGift 1.6s infinite; }
     .prize-card.grabbed {
       animation: none !important;
       box-shadow: 0 0 18px rgba(255, 209, 102, 0.95), 0 6px 12px rgba(0,0,0,0.25);
       z-index: 8;
     }
-    .prize-gold { background: #ffcad4; color: #590d22; }
+    .prize-money { background: #ffcad4; color: #590d22; }
 
     @keyframes pulseGift {
       0%, 100% { transform: scale(1); }
@@ -314,7 +315,7 @@
       margin-top: 12px;
       border-radius: 16px;
       padding: 14px;
-      border: 3px solid #8f111c;
+      border: 3px solid #123e5c;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -535,7 +536,7 @@
     }
 
     .cover-headline-box p {
-      font-size: 0.8rem;
+      font-size: 0.84rem;
       color: #e6dccb;
       margin-top: 4px;
     }
@@ -550,7 +551,7 @@
       padding-top: 10px;
     }
 
-    /* Halaman Artikel & Ucapan Marlon */
+    /* Halaman Artikel & Ucapan */
     .rubric-header {
       border-bottom: 1px solid #cbbba0;
       padding-bottom: 8px;
@@ -576,7 +577,7 @@
 
     .editorial-title {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 1.85rem;
+      font-size: 1.75rem;
       font-weight: 700;
       line-height: 1.15;
       color: var(--ink-dark);
@@ -586,17 +587,35 @@
     .letter-card {
       background: #fffdf9;
       border-left: 3px solid var(--gold-luxury);
-      padding: 16px;
+      padding: 15px 16px;
       border-radius: 0 10px 10px 0;
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
       margin-bottom: 14px;
+      max-height: 360px;
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: #c59b48 #f4ede0;
+    }
+
+    .letter-card::-webkit-scrollbar {
+      width: 5px;
+    }
+
+    .letter-card::-webkit-scrollbar-thumb {
+      background: #c59b48;
+      border-radius: 99px;
     }
 
     .letter-card p {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 1.22rem;
-      line-height: 1.55;
+      font-size: 1.12rem;
+      line-height: 1.5;
       color: #26221c;
+      margin-bottom: 10px;
+    }
+
+    .letter-card p:last-of-type {
+      margin-bottom: 0;
     }
 
     .letter-sign {
@@ -608,7 +627,7 @@
       text-align: right;
     }
 
-    /* Galeri Polaroid + Deskripsi */
+    /* Galeri Polaroid (3 Foto Simetris) */
     .gallery-subhint {
       font-size: 0.78rem;
       color: var(--ink-muted);
@@ -631,13 +650,20 @@
       transition: transform 0.2s ease;
     }
 
+    .polaroid-card.wide {
+      grid-column: span 2;
+      max-width: 240px;
+      width: 100%;
+      justify-self: center;
+    }
+
     .polaroid-card:hover {
       transform: translateY(-3px) rotate(1deg);
     }
 
     .polaroid-card img {
       width: 100%;
-      height: 105px;
+      height: 115px;
       object-fit: cover;
       display: block;
       margin-bottom: 6px;
@@ -645,7 +671,7 @@
 
     .polaroid-caption {
       font-family: 'Cinzel', serif;
-      font-size: 0.72rem;
+      font-size: 0.74rem;
       font-weight: 700;
       text-align: center;
       color: var(--burgundy);
@@ -654,7 +680,7 @@
 
     .polaroid-desc {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       line-height: 1.25;
       text-align: center;
       color: var(--ink-muted);
@@ -664,7 +690,7 @@
       overflow: hidden;
     }
 
-    /* Halaman Ramalan & Kupon */
+    /* Halaman Catatan Redaksi & Kupon */
     .forecast-item {
       background: #fffdf9;
       border: 1px solid #dfd3c0;
@@ -681,8 +707,8 @@
     }
 
     .forecast-item p {
-      font-size: 0.86rem;
-      line-height: 1.45;
+      font-size: 0.84rem;
+      line-height: 1.48;
       color: var(--ink-muted);
     }
 
@@ -726,7 +752,7 @@
 
     /* Tombol Replay / Main Mesin Capit Lagi di Akhir */
     .replay-section {
-      margin-top: 14px;
+      margin-top: 12px;
       text-align: center;
     }
 
@@ -833,14 +859,14 @@
       font-size: 0.88rem;
       font-weight: 700;
       color: var(--burgundy);
-      margin-bottom: 4px;
+      margin-bottom: 6px;
     }
 
     .modal-inner p {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 1.15rem;
+      font-size: 1.12rem;
       font-weight: 600;
-      line-height: 1.4;
+      line-height: 1.45;
       color: var(--ink-dark);
     }
 
@@ -892,21 +918,21 @@
         </div>
 
         <div class="prizes-floor">
-          <div class="prize-item prize-iphone" id="prize0">
-            <span class="emoji">📱</span>
-            <span>iPhone 17</span>
+          <div class="prize-item prize-house" id="prize0">
+            <span class="emoji">🏠</span>
+            <span>Rumah</span>
           </div>
-          <div class="prize-item prize-money" id="prize1">
-            <span class="emoji">💸</span>
-            <span>Saldo 5 Jt</span>
+          <div class="prize-item prize-car" id="prize1">
+            <span class="emoji">🚙</span>
+            <span>Mobil</span>
           </div>
           <div class="prize-item prize-card" id="prize2">
             <span class="emoji">💌</span>
             <span>Ucapan Natal</span>
           </div>
-          <div class="prize-item prize-gold" id="prize3">
-            <span class="emoji">💍</span>
-            <span>Emas 10gr</span>
+          <div class="prize-item prize-money" id="prize3">
+            <span class="emoji">💸</span>
+            <span>Saldo 180jt</span>
           </div>
         </div>
       </div>
@@ -938,7 +964,7 @@
     </div>
 
     <article class="magazine-spread">
-      <!-- HALAMAN 1: COVER MAJALAH -->
+      <!-- SAMPUL MAJALAH -->
       <div class="mag-page active" data-page="0">
         <header class="masthead">
           <div class="masthead-sub">Christmas Collector's Issue • Vol. 12</div>
@@ -949,110 +975,122 @@
           <span class="cover-tag">Edisi Khusus</span>
           <img src="images/foto1.jpeg" alt="Sampul Utama Natal" />
           <div class="cover-headline-box">
-            <h2>Selamat Hari Natal, Kesayangan! 🎄</h2>
-            <p>Edisi eksklusif tentang cinta, tawa, dan cerita indah kita di penghujung tahun.</p>
+            <h2>Merry Christmas, My Love!🎅🏻🎄</h2>
+            <p>Edisi spesial tentang kamu & aku.</p>
           </div>
         </div>
 
         <div class="cover-footer-strip">
-          <span><strong>DARI:</strong> MARLON</span>
+          <span><strong>DARI:</strong> ROSA SIMANUNGKALIT</span>
           <span>25 DESEMBER 2026</span>
         </div>
       </div>
 
-      <!-- HALAMAN 2: SURAT UTAMA MARLON (BAGIAN 1) -->
+      <!-- HAL 01: SURAT UTAMA & CHRISTMAS EDITORIAL NOTE -->
       <div class="mag-page" data-page="1">
         <div class="rubric-header">
           <span class="rubric-tag">Editorial Utama</span>
           <span class="rubric-page-num">HAL. 01</span>
         </div>
 
-        <h2 class="editorial-title">Tentang Hadirmu di Setiap Hariku</h2>
+        <h2 class="editorial-title">Merry Christmas, My Love!🎅🏻🎄</h2>
 
         <div class="letter-card">
           <p>
-            “Aku seneng banget bisa punya kamu di hidupku. Terima kasih sudah selalu jadi bagian dari hari-hariku. Semoga kita bisa terus sama-sama, saling nemenin, saling ngerti, dan punya lebih banyak cerita serta kenangan indah ke depannya. 🫶🏻”
+            selamat natal, sayang🤍 di hari yang hangat dan penuh sukacita ini, aku mau bilang sesuatu yang mungkin ga selalu sempet aku ucapin, aku bersyukur banget punya kamu di hidup aku. kehadiran kamu bikin hari hari biasa kerasa lebih hangat, dan hari hari berat kerasa lebih ringan.
           </p>
-          <div class="letter-sign">— Marlon</div>
+          <p>
+            makasi udah ada di hari hari baik aku, dan tetap tinggal di hari hari yang berantakan😅 makasi udah dengerin cerita aku, bahkan yang panjang dan diulang ulang terus hehe. makasi udah sabar waktu aku lagi rewel, cape, badmood, atau lagi susah. makasi juga buat semua perhatian kecil kamu, yang mungkin menurut kamu biasa aja, tapi buat aku berarti banget banget bangetttt.
+          </p>
+          <p>
+            sama kamu, hal sederhana jadi kerasa spesial. ngobrol random, ketawa ga jelas, sampe diem barengpun rasanya nyaman. kamu bikin aku ngerasa punya tempat pulang❤️‍🩹
+          </p>
+          <p>
+            aku tau kita ga selalu sempurna. kadang beda pendapat, kadang salah paham sampai debat diem dieman seharian. tapi aku seneng bangetttt kita masi mau saling belajar, saling ngerti, dan yang pasti milih untuk tetep bareng bareng❤️
+          </p>
+          <div class="letter-sign">— Caca —</div>
         </div>
 
         <div class="forecast-item">
-          <h4>Catatan Redaksi Natal</h4>
+          <h4>Christmas Editorial Note</h4>
           <p>
-            Setelah melewati seleksi mesin capit Sinterklas (dan merelakan iPhone 17), akhirnya kamu berhasil menjatuhkan hadiah paling berharga tahun ini ke kotak pengambilan: doa dan kasih sayang penuh dari Marlon.
+            untuk pembaca paling spesial edisi ini: KAMU!!!! setelah perjuangan di mesin capit (dan dengan berat hati merelakan saldo 180jt wkwk), akhirnya kamu berhasil dapet hadiah yang ga dijual dimana pun > doa, pelukan, dan seluruh sayang aku, tanpa batas garansi lho🤭 kamu tetap headline favorit aku🤍
           </p>
         </div>
       </div>
 
-      <!-- HALAMAN 3: GALERI MOMEN KITA (DENGAN DESKRIPSI DI SEMUA FOTO) -->
+      <!-- HAL 02: KISAH KITA (3 FOTO) -->
       <div class="mag-page" data-page="2">
         <div class="rubric-header">
-          <span class="rubric-tag">Galeri Kenangan</span>
+          <span class="rubric-tag">Kisah Kita📸</span>
           <span class="rubric-page-num">HAL. 02</span>
         </div>
 
-        <h2 class="editorial-title">Potret Terbaik Sepanjang Tahun</h2>
+        <h2 class="editorial-title">Kisah Kita📸</h2>
         <p class="gallery-subhint">Ketuk tiap foto untuk membaca cerita lengkapnya</p>
 
         <div class="polaroid-grid">
           <div class="polaroid-card"
                data-img="images/foto1.jpeg"
-               data-title="Cerita #01 • Awal Kebersamaan"
-               data-cap="Momen favorit yang selalu bikin senyum sendiri tiap kali dilihat ulang. Terima kasih sudah jadi alasan bahagiaku.">
-            <img src="images/foto1.jpeg" alt="Foto Kenangan 1" />
-            <div class="polaroid-caption">Cerita #01</div>
-            <div class="polaroid-desc">Momen favorit yang selalu bikin senyum tiap diingat lagi.</div>
+               data-title="Church Date"
+               data-cap="duduk di sebelah kamu, doa di HKBP yang sama, rasanya damai bangetttt🤍 diem diem nama kamu juga aku selipin di doa aku lho xixixixi semoga langkah kita selalu bareng dijaga dan dituntun Tuhan, Amiiiinnnn.">
+            <img src="images/foto1.jpeg" alt="Church Date" />
+            <div class="polaroid-caption">Church Date</div>
+            <div class="polaroid-desc">duduk di sebelah kamu, doa di HKBP yang sama, rasanya damai bangetttt🤍</div>
           </div>
 
           <div class="polaroid-card"
                data-img="images/foto2.jpeg"
-               data-title="Cerita #02 • Selalu Saling Nemenin"
-               data-cap="Terima kasih sudah selalu ada dan nemenin di setiap langkah maupun suasana hari-hariku sepanjang tahun ini.">
-            <img src="images/foto2.jpeg" alt="Foto Kenangan 2" />
-            <div class="polaroid-caption">Cerita #02</div>
-            <div class="polaroid-desc">Selalu nemenin di setiap langkah dan suasana hari-hariku.</div>
+               data-title="Jogging Date"
+               data-cap="niatnya olahraga biar sehat, eh malah bonusnya bisa liat kamu keringetan habis test ujian olahraga🤭 keren si, tapi kayaknya kalau bareng aku, satu putaran lagi gimana?? masih sanggup ga?? mau pelan atau cepet gapapa, asal kita tetap sejalan. EAKKKK🤪">
+            <img src="images/foto2.jpeg" alt="Jogging Date" />
+            <div class="polaroid-caption">Jogging Date</div>
+            <div class="polaroid-desc">niatnya olahraga biar sehat, eh malah bonusnya liat kamu habis test olahraga🤭</div>
           </div>
 
-          <div class="polaroid-card"
+          <div class="polaroid-card wide"
                data-img="images/foto3.jpeg"
-               data-title="Cerita #03 • Tawa & Cerita Kita"
-               data-cap="Salah satu hari paling seru bareng kamu—obrolan sederhana yang selalu terasa hangat dan nggak pernah membosankan.">
-            <img src="images/foto3.jpeg" alt="Foto Kenangan 3" />
-            <div class="polaroid-caption">Cerita #03</div>
-            <div class="polaroid-desc">Obrolan hangat dan tawa seru yang nggak pernah membosankan.</div>
-          </div>
-
-          <div class="polaroid-card"
-               data-img="images/foto4.jpeg"
-               data-title="Cerita #04 • Menuju Babak Baru"
-               data-cap="Semoga ke depannya kita makin saling mengerti dan terus mengoleksi lebih banyak kenangan indah bersama.">
-            <img src="images/foto4.jpeg" alt="Foto Kenangan 4" />
-            <div class="polaroid-caption">Cerita #04</div>
-            <div class="polaroid-desc">Menuju lebih banyak cerita dan kenangan indah ke depannya.</div>
+               data-title="Photobox Date"
+               data-cap="ruangannya sempit, gayanya seadanya, ketawa kehabisan nyari gaya ga ada habisnya🤣 beberapa detik di dalam kotak kecil itu jadi kenangan yang bisa aku liat berkali kali. favorit aku tetap sama, ada kamu di sebelah aku🥰">
+            <img src="images/foto3.jpeg" alt="Photobox Date" />
+            <div class="polaroid-caption">Photobox Date</div>
+            <div class="polaroid-desc">ruangannya sempit, gayanya seadanya, ketawa kehabisan gaya bareng kamu🤣</div>
           </div>
         </div>
       </div>
 
-      <!-- HALAMAN 4: HARAPAN NATAL, KUPON & LIHAT ULANG / MAIN MESIN CAPIT -->
+      <!-- HAL 03: HARAPAN NATAL, TIKET & REPLAY -->
       <div class="mag-page" data-page="3">
         <div class="rubric-header">
           <span class="rubric-tag">Harapan & Penutup</span>
           <span class="rubric-page-num">HAL. 03</span>
         </div>
 
-        <h2 class="editorial-title">Enjoy Your Christmas, Love! 🎄</h2>
+        <h2 class="editorial-title">Enjoy Your Christmas, Love!🤍🎄</h2>
 
         <div class="letter-card">
           <p>
-            “Semoga Natal tahun ini membawa banyak kebahagiaan buat kamu. Aku bersyukur banget bisa jalanin banyak hal sama kamu. Semoga ke depannya kita makin baik, makin ngerti satu sama lain, dan nggak pernah kehabisan cerita. Enjoy your Christmas, love! 🎄”
+            di natal ini, doa aku sederhana. semoga natal membawa damai di hati kamu, sehat buat badan kamu, dan jalan yang lancar buat semua yang lagi kamu perjuangkan. semoga kamu dikuatkan saat lelah dan diberi banyak alasan untuk tersenyum. semoga damai dan kasih natal selalu menyertai kamu dan keluarga kamu❤️‍🩹
           </p>
-          <div class="letter-sign">— Dengan Cinta, Marlon</div>
+          <p>
+            semoga kita juga punya lebih banyak waktu buat ketawa bareng, jalan bareng, makan bareng, dan bikin kenangan baru🥹 aku mau tetep ada buat kamu, waktu kamu bahagia maupun waktu kamu lagi ga baik baik aja. kalau nanti ada hari yang berat, inget ya, kamu ga harus hadapin sendirian.
+          </p>
+          <p>
+            aku ga janji jalan kita bakal selalu mulus, tapi aku mau terus terusan belajar ngertiin kamu, ngobrol baik baik, dan milih kamu lagi dan lagi, hari demi hari🥺 semoga natal tahun depan, dan tahun tahun setelahnya, kita masih saling menggenggam🥰
+          </p>
+          <p>
+            kalau hadiah dari mesin capit bisa dipilih, aku ga perlu rumah. aku udah dapet kamu, yang jadi rumah ternyaman buat aku pulang dan tinggal menetap🏡
+          </p>
+          <p>
+            Merry Christmas, My Love, My Favorite Person. I Love You, Today and Always❤️
+          </p>
+          <div class="letter-sign">— Dengan Cinta Matcha🍵—</div>
         </div>
 
         <div class="coupon-box">
-          <h4>🎟️ KUPON SPESIAL NATAL</h4>
-          <p>Berlaku untuk 1x Dinner / Ngedate Natal Bebas Request</p>
-          <button class="btn-claim" id="btnClaimCoupon" type="button">Klaim Kupon Sekarang</button>
+          <h4>🎟️ TIKET SPESIAL NATAL</h4>
+          <p>Berlaku untuk 1x Permintaan Kado Natal Bebas Request Apa Aja</p>
+          <button class="btn-claim" id="btnClaimCoupon" type="button">Klaim Tiket Sekarang</button>
         </div>
 
         <div class="replay-section">
@@ -1369,11 +1407,11 @@
       }
     });
 
-    // Klaim Kupon
+    // Klaim Tiket
     const btnClaimCoupon = document.getElementById('btnClaimCoupon');
     btnClaimCoupon.addEventListener('click', () => {
       btnClaimCoupon.classList.add('claimed');
-      btnClaimCoupon.textContent = '✓ Terklaim! Screenshot & Kirim ke Marlon';
+      btnClaimCoupon.textContent = '✓ Terklaim! Screenshot & Kirim ke Caca';
       beep(880, 0.15);
     });
 
